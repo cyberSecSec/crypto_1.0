@@ -92,6 +92,14 @@
             <artifactId>spring-boot-starter-webflux</artifactId>
         </dependency>
 
+        <!-- Binance client -->
+        <dependency>
+            <groupId>io.github.binance</groupId>
+            <artifactId>binance-connector-java</artifactId>
+            <version>3.4.1</version>
+        </dependency>
+
+
         <!-- TEST -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
