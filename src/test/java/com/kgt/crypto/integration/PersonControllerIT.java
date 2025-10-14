@@ -93,8 +93,8 @@ public class PersonControllerIT extends AbstractIT {
                 listResp.getBody() == null ? new PersonDto[]{} : listResp.getBody()
         );
         assertThat(persons).hasSize(1);
-        assertThat(persons.get(0).getId()).isEqualTo(createdId);
-        assertThat(persons.get(0).getName()).isEqualTo("Alice Updated");
+        assertThat(persons.getFirst().getId()).isEqualTo(createdId);
+        assertThat(persons.getFirst().getName()).isEqualTo("Alice Updated");
     }
 
     @Test
